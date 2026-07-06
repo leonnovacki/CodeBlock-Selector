@@ -15,7 +15,6 @@ Just two files: `manifest.json` and `content.js`.
 2. Go to `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select this folder.
-5. `code`
 
 ### Firefox
 
