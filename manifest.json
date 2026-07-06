@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Code Block Click Selection",
+  "name": "CodeBlock-Selector",
   "version": "1.0",
   "description": "Triple-click selects the whole code block. Quadruple-click falls back to normal triple-click (line/paragraph) selection.",
   "content_scripts": [
